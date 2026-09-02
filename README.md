@@ -19,9 +19,6 @@
     <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
   </li>
   <li>
-    Currently learning:
-    <ul>
-      <li>
         <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
       </li>
       <li>
@@ -30,6 +27,9 @@
       <li>
         <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS">
       </li>
+  <li>
+    Currently learning:
+    <ul>
       <li>
         <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
       </li>
